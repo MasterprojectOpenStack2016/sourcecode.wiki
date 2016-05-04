@@ -6,4 +6,4 @@ More or less useful logs can be found at `/openstack/log/instance-info`. The `ho
 
 * `scripts/run-playbooks.sh` failed early. Problems in executing iptable rules. Quiet install (-y) didn't fix it but commenting #71-81 helped to get further.
 
-* Now stuck at pip installs. WIP
+* Now stuck at `galera-install.yml` #99. Some pip installs. WIP
