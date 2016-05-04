@@ -12,6 +12,6 @@ Fix: Use the Ubuntu software administration to change distribution for the repos
 
 
 
-* `scripts/run-playbooks.sh` failed early. Problems in executing iptable rules. Quiet install (-y) didn't fix it but commenting #71-81 helped to get further.
+* `scripts/run-playbooks.sh` failed early (see [bug report](https://bugs.launchpad.net/openstack-ansible/+bug/1572449). Problems in executing iptable rules. Quiet install (-y) didn't fix it but commenting #71-81 helped to get further.
 
 * Now stuck at `galera-install.yml` #99. Some pip installs. WIP
