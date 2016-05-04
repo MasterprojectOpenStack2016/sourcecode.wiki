@@ -18,7 +18,8 @@ The ansible package for Ubuntu 16.04 has not been released, see this [Feature Re
 
 Fix: Use the Ubuntu software administration to change distribution for the repository from `xenial` to `wily`.
 
-### mongodbd failing to start
+### mongodbd Failing to Start
+
 mongodbd has to be restarted during setup but is not triggered as described [here](https://bugs.launchpad.net/openstack-ansible/+bug/1563674).
 
 `E: start: Unknown job: mongodb`
