@@ -8,13 +8,16 @@ More or less useful logs can be found at `/openstack/log/instance-info`. The `ho
 
 Most of the problems occur because of openstack-ansible incompatibilities with the new Ubuntu release 16.04. Read the steps carefully and perform the fixes before trying to start the setup script — if possible.
 
-**Ansible Package for Ubuntu 16.04 is not available** as described [here](https://github.com/ansible/ansible/issues/15524). 
+### Missing Ansible Package for Ubuntu 16.04
 
-`W: The repository 'http://ppa.launchpad.net/ansible/ansible/ubuntu xenial Release' does not have a Release file.`
+The ansible package for Ubuntu 16.04 has not been released, see this [Feature Request](https://github.com/ansible/ansible/issues/15524).
+
+`W: The repository 'http://ppa.launchpad.net/ansible/ansible/ubuntu xenial Release' does not have a Release file.` 
 
 Fix: Use the Ubuntu software administration to change distribution for the repository from `xenial` to `wily`.
 
-**mongodbd** has to be restarted during setup but is not triggered as described [here](https://bugs.launchpad.net/openstack-ansible/+bug/1563674)
+### mongodbd failing to start
+mongodbd has to be restarted during setup but is not triggered as described [here](https://bugs.launchpad.net/openstack-ansible/+bug/1563674).
 
 `E: start: Unknown job: mongodb`
 
