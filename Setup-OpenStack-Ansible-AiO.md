@@ -20,7 +20,7 @@ Fix: Use the Ubuntu software administration to change distribution for the repos
 
 ### scripts/bootstrap-aio.sh fail 
 
-Discspace assertion: change `scripts/bootstrap-aio.sh` bootstrap_host_data_disk_min_size: 60 to 5
+Discspace assertion: set `scripts/bootstrap-aio.sh` _bootstrap_host_data_disk_min_size: 60_ to 5
 
 ### mongodbd failing to start
 
