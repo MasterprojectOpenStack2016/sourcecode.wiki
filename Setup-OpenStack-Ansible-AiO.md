@@ -8,6 +8,8 @@ More or less useful logs can be found at `/openstack/log/instance-info`. The `ho
 
 Most of the problems occur because of openstack-ansible incompatibilities with the new Ubuntu release 16.04. Read the steps carefully and perform the fixes before trying to start the setup script — if possible.
 
+At the time of writing a lot of bug reports have already been filed. So it might be worthwhile to check if a fix has been committed and accepted for openstack-ansible master branch.
+
 ### Missing Ansible Package for Ubuntu 16.04
 
 The ansible package for Ubuntu 16.04 has not been released, see this [Feature Request](https://github.com/ansible/ansible/issues/15524).
@@ -23,7 +25,7 @@ mongodbd has to be restarted during setup but is not triggered as described [her
 
 Fix: Change line 319 in `/tests/roles/bootstrap-host/tasks/prepare_mongodb_service.yml` to `/etc/init.d/mongodb restart` or comment the mongodb checks completely.
 
-
+### 
 
 ## Work in Progress
 
