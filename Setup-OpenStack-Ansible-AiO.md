@@ -52,6 +52,14 @@ The only supported locale is English `en_US.UTF-8`.
 
 Fix: Remove/change every local entry to `en_US.UTF-8`.
 
+### Ctrl-Alt-Del
+
+Remove Task V-38668 in `/etc/ansible/roles/openstack-ansible-security/tasks/console.yml` visible for **root only**
+
+### rc-sysinit.conf
+
+Remove Task V-38674 in `/etc/ansible/roles/openstack-ansible-security/tasks/misc.yml` visible for **root only**
+
 ### iptables install
 
 [Bug](https://bugs.launchpad.net/openstack-ansible/+bug/1572449) while executing iptable rules. Quiet install (-y) didn't fix it but commenting #71-81 helped to get further (finished repo-install #92).
