@@ -32,6 +32,10 @@ Deprecated Fix: Change line 319 in `/tests/roles/bootstrap-host/tasks/prepare_mo
 
 New: Comment out condition of mongodb restart #38-39
 
+### Modprobe Error
+
+Only on tag 13.0.1 the [bug](https://bugs.launchpad.net/openstack-ansible/+bug/1573908) is fixed on master.
+
 ### LXC Host Creation fails
 
 The correct script for LXC host creation is not found, as the identifier `ubuntu-16.04` is unknown. A similar problem is described [here](https://bugs.launchpad.net/openstack-ansible/+bug/1573908).
