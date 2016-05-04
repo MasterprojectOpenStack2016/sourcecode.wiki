@@ -18,9 +18,9 @@ The ansible package for Ubuntu 16.04 has not been released, see this [Feature Re
 
 Fix: Use the Ubuntu software administration to change distribution for the repository from `xenial` to `wily`.
 
-### scripts/bootstrap-aio.sh fail 
+### scripts/bootstrap-aio.sh fails
 
-Discspace assertion: set `scripts/bootstrap-aio.sh` _bootstrap_host_data_disk_min_size: 60_ to 5
+Disc space assertion: set `scripts/bootstrap-aio.sh` _bootstrap_host_data_disk_min_size: 60_ to 5
 
 ### mongodbd failing to start
 
@@ -28,7 +28,9 @@ mongodbd has to be restarted during setup but is not triggered as described [her
 
 `E: start: Unknown job: mongodb`
 
-Fix: Change line 319 in `/tests/roles/bootstrap-host/tasks/prepare_mongodb_service.yml` to `/etc/init.d/mongodb restart` or comment the mongodb checks completely.
+Deprecated Fix: Change line 319 in `/tests/roles/bootstrap-host/tasks/prepare_mongodb_service.yml` to `/etc/init.d/mongodb restart` or comment the mongodb checks completely.
+
+New: Comment out condition of mongodb restart #38-39
 
 ### LXC Host Creation fails
 
