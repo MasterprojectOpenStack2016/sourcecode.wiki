@@ -12,7 +12,7 @@ Most of the problems occur because of openstack-ansible incompatibilities with t
 
 `W: The repository 'http://ppa.launchpad.net/ansible/ansible/ubuntu xenial Release' does not have a Release file.`
 
-Fix: Use the Ubuntu software administration to change distribution for the repository from xenial to wily.
+Fix: Use the Ubuntu software administration to change distribution for the repository from `xenial` to `wily`.
 
 **mongodbd restart not triggered**
 
