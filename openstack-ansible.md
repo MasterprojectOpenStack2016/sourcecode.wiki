@@ -1,0 +1,1 @@
+Write here steps required to install the official openstack-ansible project.
