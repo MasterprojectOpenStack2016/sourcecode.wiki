@@ -32,6 +32,8 @@ Deprecated Fix: Change line 319 in `/tests/roles/bootstrap-host/tasks/prepare_mo
 
 New: Comment out condition of mongodb restart #38-39
 
+## run-playbooks.sh
+
 ### Modprobe Error
 
 Only on tag 13.0.1 the [bug](https://bugs.launchpad.net/openstack-ansible/+bug/1573908) is fixed on master.
@@ -52,7 +54,7 @@ Fix: Remove/change every local entry to `en_US.UTF-8`.
 
 ### iptables install
 
-`scripts/run-playbooks.sh` failed (see [bug report](https://bugs.launchpad.net/openstack-ansible/+bug/1572449)). Problems in executing iptable rules. Quiet install (-y) didn't fix it but commenting #71-81 helped to get further (finished repo-install #92).
+[Bug](https://bugs.launchpad.net/openstack-ansible/+bug/1572449) while executing iptable rules. Quiet install (-y) didn't fix it but commenting #71-81 helped to get further (finished repo-install #92).
 
 ### WIP
 
