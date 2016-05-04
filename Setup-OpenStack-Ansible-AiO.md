@@ -25,7 +25,11 @@ mongodbd has to be restarted during setup but is not triggered as described [her
 
 Fix: Change line 319 in `/tests/roles/bootstrap-host/tasks/prepare_mongodb_service.yml` to `/etc/init.d/mongodb restart` or comment the mongodb checks completely.
 
-### 
+### LXC Host Creation Fails
+
+The correct script for LXC host creation is not found, as the identifier `ubuntu-16.04` is unknown. A similar problem is described [here](https://bugs.launchpad.net/openstack-ansible/+bug/1573908).
+
+Fix: `/etc/ansible/roles/lxc_hosts/vars$ cp ubuntu-14.04.yml ubuntu.yml`
 
 ## Work in Progress
 
