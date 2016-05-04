@@ -54,11 +54,11 @@ Fix: Remove/change every local entry to `en_US.UTF-8`.
 
 ### Ctrl-Alt-Del
 
-Remove Task V-38668 in `/etc/ansible/roles/openstack-ansible-security/tasks/console.yml` Visible for **root only**
+Skip Task V-38668 in `/etc/ansible/roles/openstack-ansible-security/tasks/console.yml` Visible for **root only**
 
 ### rc-sysinit.conf
 
-Remove Task V-38674 and following in `/etc/ansible/roles/openstack-ansible-security/tasks/misc.yml` Visible for **root only**
+Skip **two** Tasks V-38674 in `/etc/ansible/roles/openstack-ansible-security/tasks/misc.yml` Visible for **root only**
 
 ### iptables install
 
