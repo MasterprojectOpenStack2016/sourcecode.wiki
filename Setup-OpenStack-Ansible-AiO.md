@@ -14,7 +14,13 @@ Most of the problems occur because of openstack-ansible incompatibilities with t
 
 Fix: Use the Ubuntu software administration to change distribution for the repository from `xenial` to `wily`.
 
-**mongodbd restart not triggered**
+**mongodbd** has to be restarted during setup but is not triggered as described [here](https://bugs.launchpad.net/openstack-ansible/+bug/1563674)
+
+`E: start: Unknown job: mongodb`
+
+Fix: Change line 319 in `/tests/roles/bootstrap-host/tasks/prepare_mongodb_service.yml` to `/etc/init.d/mongodb restart` or comment the mongodb checks completely.
+
+
 
 ## Work in Progress
 
