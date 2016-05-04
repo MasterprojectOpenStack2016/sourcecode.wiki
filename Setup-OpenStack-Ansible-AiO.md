@@ -6,11 +6,17 @@ More or less useful logs can be found at `/openstack/log/instance-info`. The `ho
 
 ## Workarounds
 
+Most of the problems occur because of openstack-ansible incompatibilities with the new Ubuntu release 16.04. Read the steps carefully and perform the fixes before trying to start the setup script — if possible.
+
 **Ansible Package for Ubuntu 16.04 is not available** as described [here](https://github.com/ansible/ansible/issues/15524). 
+
 `W: The repository 'http://ppa.launchpad.net/ansible/ansible/ubuntu xenial Release' does not have a Release file.`
+
 Fix: Use the Ubuntu software administration to change distribution for the repository from xenial to wily.
 
+**mongodbd restart not triggered**
 
+## Work in Progress
 
 * `scripts/run-playbooks.sh` failed early (see [bug report](https://bugs.launchpad.net/openstack-ansible/+bug/1572449). Problems in executing iptable rules. Quiet install (-y) didn't fix it but commenting #71-81 helped to get further.
 
