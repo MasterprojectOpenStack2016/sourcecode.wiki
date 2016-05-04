@@ -18,6 +18,10 @@ The ansible package for Ubuntu 16.04 has not been released, see this [Feature Re
 
 Fix: Use the Ubuntu software administration to change distribution for the repository from `xenial` to `wily`.
 
+### scripts/bootstrap-aio.sh fail 
+
+Discspace assertion: change `scripts/bootstrap-aio.sh` bootstrap_host_data_disk_min_size: 60 to 5
+
 ### mongodbd failing to start
 
 mongodbd has to be restarted during setup but is not triggered as described [here](https://bugs.launchpad.net/openstack-ansible/+bug/1563674).
