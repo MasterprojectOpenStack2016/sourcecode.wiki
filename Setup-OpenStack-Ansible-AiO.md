@@ -1,6 +1,8 @@
-Steps required to install the official [openstack-ansible](https://github.com/openstack/openstack-ansible) project on Ubuntu 16.04 LTS. [Quick Start Guide](http://docs.openstack.org/developer/openstack-ansible/developer-docs/quickstart-aio.html)
+Steps required to install the official [openstack-ansible](https://github.com/openstack/openstack-ansible) project on Ubuntu 16.04 LTS. 
 
-More or less useful logs can be found at `/openstack/log/instance-info`. The `host_info*.log` contains the last output of the installation script (information of the so far installed setup).
+[All-in-One Quick Start Guide](http://docs.openstack.org/developer/openstack-ansible/developer-docs/quickstart-aio.html)
+
+More or less useful logs can be found at `/openstack/log/instance-info`. The `host_info*.log` contains the most recent output of the installation script (information on setup progress).
 
 ## Workarounds
 
