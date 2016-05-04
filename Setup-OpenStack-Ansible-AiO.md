@@ -18,7 +18,7 @@ The ansible package for Ubuntu 16.04 has not been released, see this [Feature Re
 
 Fix: Use the Ubuntu software administration to change distribution for the repository from `xenial` to `wily`.
 
-### mongodbd Failing to Start
+### mongodbd failing to start
 
 mongodbd has to be restarted during setup but is not triggered as described [here](https://bugs.launchpad.net/openstack-ansible/+bug/1563674).
 
@@ -26,11 +26,19 @@ mongodbd has to be restarted during setup but is not triggered as described [her
 
 Fix: Change line 319 in `/tests/roles/bootstrap-host/tasks/prepare_mongodb_service.yml` to `/etc/init.d/mongodb restart` or comment the mongodb checks completely.
 
-### LXC Host Creation Fails
+### LXC Host Creation fails
 
 The correct script for LXC host creation is not found, as the identifier `ubuntu-16.04` is unknown. A similar problem is described [here](https://bugs.launchpad.net/openstack-ansible/+bug/1573908).
 
 Fix: `/etc/ansible/roles/lxc_hosts/vars$ cp ubuntu-14.04.yml ubuntu.yml`
+
+### Unsupported locale Setting
+
+The only supported locale is English `en_US.UTF-8`.
+
+`locale.Error: unsupported locale setting`
+
+Fix: Remove/change every local entry to `en_US.UTF-8`.
 
 ## Work in Progress
 
