@@ -50,8 +50,10 @@ The only supported locale is English `en_US.UTF-8`.
 
 Fix: Remove/change every local entry to `en_US.UTF-8`.
 
-## Work in Progress
+### iptables install
 
-* `scripts/run-playbooks.sh` failed early (see [bug report](https://bugs.launchpad.net/openstack-ansible/+bug/1572449). Problems in executing iptable rules. Quiet install (-y) didn't fix it but commenting #71-81 helped to get further.
+`scripts/run-playbooks.sh` failed (see [bug report](https://bugs.launchpad.net/openstack-ansible/+bug/1572449)). Problems in executing iptable rules. Quiet install (-y) didn't fix it but commenting #71-81 helped to get further (finished repo-install #92).
 
-* Now stuck at `galera-install.yml` #99. Some pip installs. WIP
+### WIP
+
+Now stuck at `galera-install.yml` #99. Some pip installs.
