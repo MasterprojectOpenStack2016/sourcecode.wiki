@@ -50,7 +50,7 @@ The only supported locale is English `en_US.UTF-8`.
 
 `locale.Error: unsupported locale setting`
 
-Fix: Remove/change every local entry to `en_US.UTF-8`.
+Fix: Set `LC_ALL="en_US.UTF-8"` in `/etc/environment` and reboot.
 
 ### Ctrl-Alt-Del
 
