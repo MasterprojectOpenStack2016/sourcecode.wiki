@@ -36,13 +36,13 @@ New: Comment out condition of mongodb restart #38-39
 
 ### Modprobe Error
 
-Only on tag 13.0.1 the [bug](https://bugs.launchpad.net/openstack-ansible/+bug/1573908) is fixed on master.
+Only on tag 13.0.1 the [bug](https://bugs.launchpad.net/openstack-ansible/+bug/1573908) is fixed on master. [Apply this commit](https://github.com/openstack/openstack-ansible-openstack_hosts/commit/ada466cccd8a55f6ed43ad2f3bc75a0a72bdbd77)
 
 ### LXC Host Creation fails
 
 The correct script for LXC host creation is not found, as the identifier `ubuntu-16.04` is unknown. A similar problem is described [here](https://bugs.launchpad.net/openstack-ansible/+bug/1573908).
 
-Fix: `/etc/ansible/roles/lxc_hosts/vars$ cp ubuntu-14.04.yml ubuntu.yml`
+Fix: `sudo cp /etc/ansible/roles/lxc_hosts/vars/ubuntu-14.04.yml /etc/ansible/roles/lxc_hosts/vars/ubuntu.yml`
 
 ### Unsupported locale Setting
 
