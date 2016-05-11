@@ -22,12 +22,12 @@ The scripts follow the [All-in-One Quick Start Guide](http://docs.openstack.org/
         $ sudo apt-get install virtualbox
         $ sudo apt-get install vagrant
        
-5. Install git and clone this repository
+5. Install git and Clone this Repository
 
         $ sudo apt-get -y install git
         $ git clone https://github.com/MasterprojectOpenStack2016/sourcecode.git
 
-6. Enter the repository and start the installation.
+6. Enter the Repository and Start the Installation.
 
         $ cd sourcecode/multinode-installation
         $ vagrant up
@@ -47,12 +47,20 @@ Administration
 
         $ vagrant up
 
-2. List the OpenStack LXC conatiners
+2. List the OpenStack LXC Conatiners
 
         $ sudo lxc-ls --fancy
 
     After a successful installation 25 containers should be visible and running. When the VM is restarted, the containers take up to 5 minutes to boot.
 
-3. Open Horizon Dashboard
+3. Find User Credentials
+
+        $ cat /etc/openstack_deploy/user_secets.yml
+
+4. Open Horizon Dashboard
 
         https://192.168.124.101
+    
+    You can verify the IP of your Horizon container via
+
+        ip -f inet -o addr show eth1|cut -d\  -f 7 | cut -d/ -f 1
