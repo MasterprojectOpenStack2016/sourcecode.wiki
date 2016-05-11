@@ -5,6 +5,8 @@ Progress
 
 **2016-05-11** Installation successful 
 
+**Todo** Howto configure iptables for dashboard viewing on host?
+
 
 Installation Steps
 ------------------
@@ -36,3 +38,13 @@ The scripts follow the [All-in-One Quick Start Guide](http://docs.openstack.org/
 Administration
 --------------
 
+1. Login to the OpenStack VM
+    
+        $ cd folder-containing-your-Vagrantfile
+        $ vagrant ssh
+
+2. List the OpenStack LXC conatiners
+
+        $ sudo lxc -ls
+
+    After a successful installation NUMBER_OF_CONTAINERS should be visible and running. When the VM ist restarted the containers take up to 5 minutes.
