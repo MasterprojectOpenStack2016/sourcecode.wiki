@@ -43,8 +43,16 @@ Administration
         $ cd DIRECTORY_CONTAINING_YOUR_VAGRANTFILE
         $ vagrant ssh
 
+    If the VM has stopped, you can safely restart via
+
+        $ vagrant up
+
 2. List the OpenStack LXC conatiners
 
         $ sudo lxc-ls --fancy
 
     After a successful installation 25 containers should be visible and running. When the VM is restarted, the containers take up to 5 minutes to boot.
+
+3. Open Horizon Dashboard
+
+        https://192.168.124.101
