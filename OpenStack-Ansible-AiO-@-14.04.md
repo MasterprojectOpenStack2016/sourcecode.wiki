@@ -40,11 +40,11 @@ Administration
 
 1. Login to the OpenStack VM
     
-        $ cd folder-containing-your-Vagrantfile
+        $ cd DIRECTORY_CONTAINING_YOUR_VAGRANTFILE
         $ vagrant ssh
 
 2. List the OpenStack LXC conatiners
 
-        $ sudo lxc -ls
+        $ sudo lxc-ls --fancy
 
-    After a successful installation NUMBER_OF_CONTAINERS should be visible and running. When the VM ist restarted the containers take up to 5 minutes.
+    After a successful installation 25 containers should be visible and running. When the VM is restarted, the containers take up to 5 minutes to boot.
