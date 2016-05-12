@@ -57,6 +57,8 @@ Administration
 
         $ sudo cat /etc/openstack_deploy/user_secets.yml
 
+   Use `keystone_auth_admin_password`  to login as `admin`.
+
 4. Open Horizon Dashboard
 
         https://192.168.124.101
