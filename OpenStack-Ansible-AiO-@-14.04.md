@@ -5,7 +5,7 @@ Progress
 
 **2016-05-11** Installation successful 
 
-**Todo** Howto configure iptables for dashboard viewing on host?
+**2016-05-11** Configure forwarding of the dashboard to host via iptables in [Provision script](https://github.com/MasterprojectOpenStack2016/sourcecode/blob/vagrant-trusty/multinode_installation/provision.sh)
 
 
 Installation Steps
@@ -55,7 +55,7 @@ Administration
 
 3. Find User Credentials
 
-        $ cat /etc/openstack_deploy/user_secets.yml
+        $ sudo cat /etc/openstack_deploy/user_secets.yml
 
 4. Open Horizon Dashboard
 
